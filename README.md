@@ -107,6 +107,8 @@ Scores reached their lowest levels around 2022, followed by signs of recovery be
 
 This pattern was observed across every U.S. region and most states, suggesting that the decline was not isolated to a particular geographic area.
 
+![](images/yoy_change.png)
+
 ### 3. Regional Differences in Patient Experience
 
 The Central United States, particularly the West North Central, West South Central, East North Central, and East South Central regions, generally had higher average HCAHPS scores.
