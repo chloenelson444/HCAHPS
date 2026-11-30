@@ -1,1 +1,290 @@
-# HCAHPS
+# HCAHPS | Hospital Patient Experience Trends & Quality Improvement Opportunities
+
+## Project Background
+
+TerraHealth is a mock healthcare organization focused on funding and evaluating health initiatives. This project examines ten years of Hospital Consumer Assessment of Healthcare Providers and Systems (HCAHPS) data (2016–2025), translating national patient experience trends into actionable recommendations for healthcare stakeholders.
+
+The intended audience includes national healthcare associations, hospital administrators, and patient experience managers. Recommendations focus on opportunities to improve patient experience at the regional, state, and individual hospital levels through evidence-based quality improvement strategies.
+
+## Executive Summary
+
+HCAHPS measures patients' perspectives on their hospital care and provides a standardized way to compare patient experiences across U.S. hospitals.
+
+An analysis of HCAHPS data from 2016–2025 identified several areas of strength and opportunities for improvement across nine patient experience measures.
+
+Discharge information consistently received the highest average top-box score (87%), followed by doctor communication (79%) and nurse communication (79%). In contrast, quietness of the hospital environment (56.8%), communication about medicines (60.7%), and staff responsiveness (61.8%) had the lowest scores in 2025.
+
+All nine measures experienced declines over the ten-year period. Staff responsiveness had the largest decrease (-4.94 percentage points), followed by quietness (-3.92 percentage points) and communication about medicines (-3.43 percentage points).
+
+The analysis also identified geographic differences in patient experience. West North Central ranked highest overall among U.S. regions, while the Mid-Atlantic ranked lowest. At the state level, Nebraska, South Dakota, Louisiana, Wisconsin, and Minnesota had the highest average scores.
+
+Across nearly all regions and states, patient experience scores declined between 2020 and 2022, followed by signs of recovery beginning in 2023. These findings highlight opportunities for targeted quality improvement, particularly in staff responsiveness, communication about medicines, and the hospital environment.
+
+## Data & Methodology
+
+### Data Sources
+
+HCAHPS data were obtained from two sources:
+
+- **Centers for Medicare & Medicaid Services (CMS):** Hospital data for the most recent seven years were retrieved from the [CMS Provider Data Catalog – Archived Hospital Data](https://data.cms.gov/provider-data/archived-data/hospitals).
+- **National Bureau of Economic Research (NBER):** Historical hospital data were retrieved for earlier years from the [CMS Hospital Compare Data Archive](https://www.nber.org/research/data/centers-medicare-medicaid-services-cms-hospital-compare-data).
+
+The analysis includes hospital patient experience data from 2016 through 2025.
+
+### HCAHPS Measures
+
+The HCAHPS survey measures patients' perspectives on several aspects of their hospital experience. This analysis includes nine measures across three categories:
+
+**Composite Measures**
+- Nurse communication: Courtesy and respect, listening, and explanations.
+- Doctor communication: Courtesy and respect, listening, and explanations.
+- Communication about medicines: Medication explanations and discussion of potential side effects.
+- Discharge information: Information about help after discharge and symptoms to watch for.
+- Staff responsiveness: Assistance with the call button and help using the bathroom.
+
+**Individual Measures**
+- Cleanliness of the hospital environment.
+- Quietness of the hospital environment.
+
+**Global Measures**
+- Overall hospital rating.
+- Willingness to recommend the hospital.
+
+### Analytical Approach
+
+The analysis focused on the percentage of patients providing a top-box response. Depending on the question, top-box responses included the highest response categories, such as a rating of 9 or 10, "Always," "Strongly Agree," or "Yes."
+
+Average top-box scores were used to compare patient experiences across years, geographic regions, and states. Year-over-year changes were calculated to identify longer-term trends and potential disruptions, including changes during the COVID-19 pandemic.
+
+Correlation analysis was also used to examine relationships between patient experience measures and identify areas where improvement initiatives may have overlapping benefits.
+
+## Key Findings
+
+### 1. National Trends: Areas of Strength and Opportunity
+
+Several measures maintained average top-box scores above 70% across the ten-year period.
+
+| Patient experience measure | Average top-box score |
+|---|---:|
+| Discharge information | 87% |
+| Doctor communication | 79% |
+| Nurse communication | 79% |
+| Cleanliness | 72% |
+| Overall hospital rating | 70% |
+
+Discharge information consistently received the highest scores among the measures analyzed.
+
+In contrast, quietness, communication about medicines, and staff responsiveness were among the lowest-scoring measures. These areas also experienced some of the largest declines over the study period.
+
+By 2025, average top-box scores for these measures were:
+
+- Quietness: 56.8%
+- Communication about medicines: 60.7%
+- Staff responsiveness: 61.8%
+
+**Changes from 2016 to 2025**
+
+All nine measures experienced declines over the ten-year period. The largest decreases were concentrated in areas involving staff availability, the hospital environment, and medication communication.
+
+- Staff responsiveness: -4.94 percentage points
+- Quietness: -3.92 percentage points
+- Communication about medicines: -3.43 percentage points
+- Cleanliness: -1.28 percentage points
+
+Cleanliness experienced the smallest decline among the measures analyzed.
+
+### 2. COVID-19 and Changes in Patient Experience
+
+The analysis identified a substantial decline in patient experience scores during the COVID-19 pandemic.
+
+From 2020 to 2022, average top-box scores decreased by approximately 2.1 percentage points across the nine measures. Every measure declined by at least one percentage point.
+
+The largest decreases occurred in:
+- Willingness to recommend the hospital: -3.3 percentage points.
+- Overall hospital rating: -3.0 percentage points.
+
+Scores reached their lowest levels around 2022, followed by signs of recovery beginning in 2023.
+
+This pattern was observed across nearly every U.S. region and most states, suggesting that the decline was not isolated to a particular geographic area.
+
+### 3. Regional Differences in Patient Experience
+
+The Central United States, particularly the West North Central, West South Central, East North Central, and East South Central regions, generally had higher average HCAHPS scores.
+
+**Highest-performing region: West North Central**
+
+West North Central ranked first overall and placed among the top two regions in most patient experience measures:
+
+- Discharge information: 88%
+- Doctor communication: 82%
+- Nurse communication: 81%
+- Cleanliness: 75%
+- Overall hospital rating: 75%
+- Willingness to recommend: 74%
+- Staff responsiveness: 69%
+- Communication about medicines: 64%
+
+West South Central and East South Central had the highest average scores for quietness, at 67% and 65%, respectively.
+
+**Lowest-performing region: Mid-Atlantic**
+
+The Mid-Atlantic ranked ninth overall and was among the two lowest-performing regions in most measures:
+
+- Cleanliness: 70%
+- Communication about medicines: 61%
+- Discharge information: 86%
+- Doctor communication: 77%
+- Overall hospital rating: 67%
+- Quietness: 52%
+- Willingness to recommend: 66%
+- Staff responsiveness: 62%
+
+The Pacific and South Atlantic regions had the lowest nurse communication scores, at 76% and 78%, respectively.
+
+**Changes Over Time**
+
+No region experienced an overall improvement in average HCAHPS scores over the ten-year period.
+
+New England (-3.44 percentage points) and East North Central (-3.23 percentage points) experienced the largest average declines across the nine measures. The Pacific region experienced the smallest decline (-1.72 percentage points).
+
+Despite differences in the magnitude of decline, all regions experienced a similar pattern of decreasing scores during the pandemic, with the lowest scores occurring around 2022 and recovery beginning in 2023.
+
+### 4. State-Level Differences in Patient Experience
+
+Average patient experience scores varied considerably across states.
+
+**Highest-performing states**
+
+The five highest-ranking states, based on average scores across all years and measures, were:
+
+| State | Average top-box score |
+|---|---:|
+| Nebraska | 76.8% |
+| South Dakota | 76.6% |
+| Louisiana | 76.3% |
+| Wisconsin | 76.0% |
+| Minnesota | 75.6% |
+
+**Lowest-performing states**
+
+The lowest average scores were observed in:
+
+| State | Average top-box score |
+|---|---:|
+| District of Columbia | 65.5% |
+| New York | 66.3% |
+| New Jersey | 67.1% |
+
+State-level performance also varied by patient experience measure. For example, South Dakota and Nebraska had the highest scores for overall hospital rating, while Wisconsin and Vermont had the highest discharge information scores. Louisiana and Maine performed particularly well in nurse communication.
+
+**Changes Over Time**
+
+Delaware (-6.22 percentage points), Arizona (-4.41 percentage points), Massachusetts (-4.22 percentage points), and Alabama (-4.03 percentage points) experienced the largest declines over the ten-year period.
+
+West Virginia experienced the smallest decline (-0.07 percentage points), while Utah was the only state to show an overall improvement (+0.19 percentage points).
+
+Most states followed the national pattern of declining scores between 2020 and 2022, followed by recovery beginning in 2023. A few states deviated from this trend. Utah's decline began in 2021, Montana maintained its average score between 2021 and 2022 before improving, and Indiana did not demonstrate a similar recovery.
+
+## Recommendations: Evidence-Based Quality Improvement Opportunities
+
+The analysis identified three priority areas for improvement: staff responsiveness, communication about medicines, and quietness of the hospital environment.
+
+To identify potential interventions, published peer-reviewed research was reviewed for hospital strategies associated with improvements in HCAHPS scores and patient satisfaction. The following recommendations are based on existing research; hospital characteristics, staffing resources, and operational needs should be considered before implementation.
+
+### 1. Improve Staff Responsiveness Through Structured Nursing Rounds
+
+**Recommended intervention: Hourly 4P Nursing Rounds**
+
+Structured nursing rounds provide an opportunity for nursing teams to proactively address patients' needs, potentially reducing delays in assistance and improving perceptions of staff responsiveness.
+
+The 4P approach focuses on:
+- Pain management.
+- Personal needs, including elimination.
+- Positioning.
+- Placement of needed items within reach.
+
+A systematic review identified nursing rounds as a promising strategy for improving patient satisfaction. Individual quality improvement studies also found improvements in HCAHPS scores following implementation of structured hourly rounding.
+
+**Supporting research:**
+- Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
+- Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
+- Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
+
+### 2. Improve Communication About Medicines Through Patient Education
+
+**Recommended interventions: Staff Education and Medication Communication**
+
+Communication about medicines was among the lowest-scoring measures and experienced one of the largest declines over the study period.
+
+Research suggests that structured education for healthcare providers and improved patient education tools can improve communication-related HCAHPS outcomes.
+
+Potential strategies include:
+- Providing nurses with additional education on medication communication.
+- Using patient education videos and smart-room technology to reinforce medication information.
+- Improving communication about medication purpose, instructions, and potential side effects.
+- Incorporating pharmacist-led medication reconciliation into discharge planning.
+
+Wang et al. (2013) found improvements in medication communication following the implementation of patient education interventions using smart-room technology. Figueroa et al. (2018) also identified an association between pharmacist involvement in medication reconciliation and higher HCAHPS communication-about-medicines scores.
+
+**Supporting research:**
+- Wang et al. (2013). *The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population.* Computers, Informatics, Nursing.
+- Figueroa et al. (2018). *Hospital-level care coordination strategies associated with better patient experience.* BMJ Quality & Safety.
+
+### 3. Improve the Hospital Environment Through Facility and Room-Based Strategies
+
+**Recommended interventions: Quietness Initiatives and Private Patient Rooms**
+
+Quietness was the lowest-scoring patient experience measure across the study period. Because hospital noise can originate from multiple sources, improvement efforts may include both environmental changes and adjustments to staff routines.
+
+Potential strategies include:
+- Establishing quiet hours and reducing unnecessary nighttime interruptions.
+- Reducing noise from staff conversations, equipment, and alarms when clinically appropriate.
+- Evaluating room assignments and opportunities for private-room accommodations.
+
+Boylan et al. (2019) found that patients assigned to private rooms reported more positive experiences for quietness, overall hospital rating, and willingness to recommend the hospital compared with patients assigned to double-occupancy rooms.
+
+Research on hospital renovations has also identified improvements in perceived cleanliness following construction of new facilities, although the findings did not demonstrate similar improvements across other patient experience measures.
+
+**Supporting research:**
+- Boylan et al. (2019). Research examining private versus double-occupancy rooms and HCAHPS outcomes among total joint arthroplasty patients.
+- Siddiqui et al. (2015). *Changes in patient satisfaction related to hospital renovation: experience with a new clinical building.* Journal of Hospital Medicine.
+
+### 4. Strengthen Discharge Coordination and Post-Discharge Communication
+
+Although discharge information was the highest-scoring measure, care coordination strategies may offer additional opportunities to improve medication communication, overall hospital ratings, and willingness to recommend a hospital.
+
+Potential strategies include:
+- Creating discharge summaries before patients leave the hospital.
+- Using dedicated discharge nurses or discharge coordinators.
+- Conducting follow-up telephone calls within 48 hours of discharge.
+- Incorporating pharmacists into medication reconciliation and discharge planning.
+
+Figueroa et al. (2018) found that creating discharge summaries before discharge was positively associated with all four HCAHPS measures examined: discharge information, communication about medicines, overall hospital rating, and willingness to recommend the hospital.
+
+The study also identified positive associations between specific care coordination strategies and individual HCAHPS measures, including post-discharge telephone calls and pharmacist involvement in medication reconciliation.
+
+**Supporting research:**
+- Figueroa et al. (2018). *Hospital-level care coordination strategies associated with better patient experience.* BMJ Quality & Safety.
+- Ciaramella et al. (2014). *Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position.* Nursing for Women's Health.
+- Setia & Meade (2009). *Bundling the value of discharge telephone calls and leader rounding.* Journal of Nursing Administration.
+- Kennedy et al. (2013). *Three nursing interventions' impact on HCAHPS scores.* Journal of Nursing Care Quality.
+
+### 5. Consider Staffing Levels When Evaluating Patient Experience
+
+Research has identified an association between nursing staff availability and more positive patient experiences.
+
+Delhy et al. (2021) found that greater registered nurse and nursing assistant hours per patient day were associated with more positive scores across all eight HCAHPS measures examined.
+
+Hospital leadership may consider staffing levels when evaluating low patient experience scores, particularly in areas involving staff responsiveness and nurse communication.
+
+**Supporting research:**
+- Delhy et al. (2021). *The impact of nursing staff on satisfaction scores for U.S. hospitals: A production function approach.* Medical Care Research and Review.
+
+### Considerations for Implementation
+
+Hospital improvement strategies should account for differences in hospital size, location, staffing, and available resources. Research suggests that smaller, rural, nonteaching, and nonprofit hospitals tend to report higher HCAHPS scores than other hospital types.
+
+Rather than applying a single intervention across all hospitals, administrators may benefit from identifying high-performing hospitals with similar characteristics and evaluating which practices could be adapted to their own settings.
+
+**Supporting research:**
+- Beckett et al. (2024). *Interventions and hospital characteristics associated with patient experience: an update of the evidence.* Medical Care Research and Review.
