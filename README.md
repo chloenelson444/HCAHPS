@@ -76,15 +76,9 @@ Several measures maintained average top-box scores above 70% across the ten-year
 
 Discharge information consistently received the highest scores among the measures analyzed.
 
+In contrast, quietness, communication about medicines, and staff responsiveness were among the lowest-scoring measures. These areas also experienced some of the largest declines over the study period. By 2025, average top-box scores for these measures were 56.8% (Quietness), 60.7% (Communication about medicines), and 61.8% (Staff responsiveness) 
+  
 ![](images/measures_linegraph.png)
-
-In contrast, quietness, communication about medicines, and staff responsiveness were among the lowest-scoring measures. These areas also experienced some of the largest declines over the study period.
-
-By 2025, average top-box scores for these measures were:
-
-- Quietness: 56.8%
-- Communication about medicines: 60.7%
-- Staff responsiveness: 61.8%
 
 **Changes from 2016 to 2025**
 
