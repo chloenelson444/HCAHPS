@@ -52,6 +52,9 @@ The HCAHPS survey measures patients' perspectives on several aspects of their ho
 - Overall hospital rating.
 - Willingness to recommend the hospital.
 
+
+**Further details on data sources, cleaning and preparation for analysis are provided in the [SQL](geoaq.sql) and [python](data_source_and_carpentry.ipynb) code linked.**
+
 ### Analytical Approach
 
 The analysis focused on the percentage of patients providing a top-box response. Depending on the question, top-box responses included the highest response categories, such as a rating of 9 or 10, "Always," "Strongly Agree," or "Yes."
