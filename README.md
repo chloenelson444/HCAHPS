@@ -53,7 +53,9 @@ The HCAHPS survey measures patients' perspectives on several aspects of their ho
 - Willingness to recommend the hospital.
 
 
-**Further details on data sources, cleaning and preparation for analysis are provided in the [SQL](geoaq.sql) and [python](data_source_and_carpentry.ipynb) code linked.**
+**Further details on data sources, cleaning and preparation for analysis are provided in the [SQL](exploratory_data_analysis/EDA_airquality.ipynb) and [python](gwr/SpatialAutocorrelation_airquality.ipynb) code linked.**
+
+ **Airquality: [Exploratory data analysis](exploratory_data_analysis/EDA_airquality.ipynb) and [Geospatial autocorrelation](gwr/SpatialAutocorrelation_airquality.ipynb) (Hot spot analysis)**
 
 ### Analytical Approach
 
