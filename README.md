@@ -74,6 +74,8 @@ Several measures maintained average top-box scores above 70% across the ten-year
 
 Discharge information consistently received the highest scores among the measures analyzed.
 
+![](images/measures_linegraph.png)
+
 In contrast, quietness, communication about medicines, and staff responsiveness were among the lowest-scoring measures. These areas also experienced some of the largest declines over the study period.
 
 By 2025, average top-box scores for these measures were:
@@ -89,9 +91,11 @@ All nine measures experienced declines over the ten-year period. The largest dec
 - Staff responsiveness: -4.94 percentage points
 - Quietness: -3.92 percentage points
 - Communication about medicines: -3.43 percentage points
-- Cleanliness: -1.28 percentage points
+
+![](images/decade_decrease.png)
 
 Cleanliness experienced the smallest decline among the measures analyzed.
+- Cleanliness: -1.28 percentage points
 
 ### 2. COVID-19 and Changes in Patient Experience
 
@@ -113,33 +117,14 @@ The Central United States, particularly the West North Central, West South Centr
 
 **Highest-performing region: West North Central**
 
-West North Central ranked first overall and placed among the top two regions in most patient experience measures:
+West North Central ranked first overall and placed among the top two regions in most patient experience measures:  including Discharge information (88%), nurse communication (81%), cleanliness (75%), doctor’s communication (82%), Hospital Rating (75%), Hospital Recommend (74%), staff responsiveness (69%), and Communication about Medicines (64%). West South Central and East South Central had the highest average scores for quietness, at 67% and 65%, respectively.
 
-- Discharge information: 88%
-- Doctor communication: 82%
-- Nurse communication: 81%
-- Cleanliness: 75%
-- Overall hospital rating: 75%
-- Willingness to recommend: 74%
-- Staff responsiveness: 69%
-- Communication about medicines: 64%
+![](westnorthcentral.png)
 
-West South Central and East South Central had the highest average scores for quietness, at 67% and 65%, respectively.
 
 **Lowest-performing region: Mid-Atlantic**
 
-The Mid-Atlantic ranked ninth overall and was among the two lowest-performing regions in most measures:
-
-- Cleanliness: 70%
-- Communication about medicines: 61%
-- Discharge information: 86%
-- Doctor communication: 77%
-- Overall hospital rating: 67%
-- Quietness: 52%
-- Willingness to recommend: 66%
-- Staff responsiveness: 62%
-
-The Pacific and South Atlantic regions had the lowest nurse communication scores, at 76% and 78%, respectively.
+The Mid-Atlantic ranked ninth overall and was among the two lowest-performing regions in most measures including Cleanliness (70%), Communication about Medicines (61%), discharge information (86%), Doctors Communication (77%), Hospital Rating (67%), Quietness (52%), Recommend Hospital (66%), Staff Responsiveness (62%). Pacific and South Atlantic were lowest in Nurse communication with 76% and 78% average top box scores respectively. The Pacific and South Atlantic regions had the lowest nurse communication scores, at 76% and 78%, respectively.
 
 **Changes Over Time**
 
@@ -148,6 +133,8 @@ No region experienced an overall improvement in average HCAHPS scores over the t
 New England (-3.44 percentage points) and East North Central (-3.23 percentage points) experienced the largest average declines across the nine measures. The Pacific region experienced the smallest decline (-1.72 percentage points).
 
 Despite differences in the magnitude of decline, all regions experienced a similar pattern of decreasing scores during the pandemic, with the lowest scores occurring around 2022 and recovery beginning in 2023.
+
+![](region_linegraph.png)
 
 ### 4. State-Level Differences in Patient Experience
 
@@ -164,6 +151,9 @@ The five highest-ranking states, based on average scores across all years and me
 | Louisiana | 76.3% |
 | Wisconsin | 76.0% |
 | Minnesota | 75.6% |
+
+![](state_ranking.png)
+
 
 **Lowest-performing states**
 
