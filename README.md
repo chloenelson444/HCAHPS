@@ -109,7 +109,7 @@ The largest decreases occurred in:
 
 Scores reached their lowest levels around 2022, followed by signs of recovery beginning in 2023.
 
-This pattern was observed across nearly every U.S. region and most states, suggesting that the decline was not isolated to a particular geographic area.
+This pattern was observed across every U.S. region and most states, suggesting that the decline was not isolated to a particular geographic area.
 
 ### 3. Regional Differences in Patient Experience
 
