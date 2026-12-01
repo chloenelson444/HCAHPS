@@ -179,10 +179,6 @@ To identify potential interventions, published peer-reviewed research was review
 
 HCAHPS Measures improved: all except responsive of hospital staff
 
-*Supporting research:*
-- Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
-- Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
-- Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
 
 ### 2. Improve Communication About Medicines Through Patient Education
 
@@ -258,3 +254,11 @@ Rather than applying a single intervention across all hospitals, administrators 
 
 **Supporting research:**
 - Beckett et al. (2024). *Interventions and hospital characteristics associated with patient experience: an update of the evidence.* Medical Care Research and Review.
+
+
+References
+
+*Supporting research:*
+- Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
+- Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
+- Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
