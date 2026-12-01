@@ -175,14 +175,15 @@ The analysis identified three priority areas for improvement: staff responsivene
 To identify potential interventions, published peer-reviewed research was reviewed for hospital strategies associated with improvements in HCAHPS scores and patient satisfaction. The following recommendations are based on existing research; hospital characteristics, staffing resources, and operational needs should be considered before implementation.
 
 
-**1. Hourly 4P Nursing Rounds**: Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Davidson et al., 2017). One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March (2015), Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
+### 1. Hourly 4P Nursing Rounds 
+Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Davidson et al., 2017). One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March (2015), Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
 
 HCAHPS Measures improved: all except responsive of hospital staff
 
 
-### 2. Improve Communication About Medicines Through Patient Education
+### 2. Education Sessions
 
-**Recommended interventions: Staff Education and Medication Communication**: Communication about medicines was among the lowest-scoring measures and experienced one of the largest declines over the study period. Research suggests that structured education for healthcare providers and improved patient education tools can improve communication-related HCAHPS outcomes. 
+Communication about medicines was among the lowest-scoring measures and experienced one of the largest declines over the study period. Research suggests that structured education for healthcare providers and improved patient education tools can improve communication-related HCAHPS outcomes. 
 
 - Nurses attending education sessions in the use of smart room technology with surgical patients improved Communication about Medicine (Wang et al., 2013)
 - Physician education and real-time feedback of patient satisfaction via an information technology intervention improved Communication with Doctors and Recommend the Hospital domains.(Banka et al., 2015)  
