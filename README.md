@@ -175,34 +175,30 @@ The analysis identified three priority areas for improvement: staff responsivene
 To identify potential interventions, published peer-reviewed research was reviewed for hospital strategies associated with improvements in HCAHPS scores and patient satisfaction. The following recommendations are based on existing research; hospital characteristics, staffing resources, and operational needs should be considered before implementation.
 
 
-###**1. Hourly 4P Nursing Rounds**: Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Davidson et al., 2017). One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March (2015), Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
+**1. Hourly 4P Nursing Rounds**: Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Davidson et al., 2017). One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March (2015), Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
 
 HCAHPS Measures improved: all except responsive of hospital staff
 
-**Supporting research:**
+*Supporting research:*
 - Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
 - Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
 - Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
 
 ### 2. Improve Communication About Medicines Through Patient Education
 
-**Recommended interventions: Staff Education and Medication Communication**
+**Recommended interventions: Staff Education and Medication Communication**: Communication about medicines was among the lowest-scoring measures and experienced one of the largest declines over the study period. Research suggests that structured education for healthcare providers and improved patient education tools can improve communication-related HCAHPS outcomes. 
 
-Communication about medicines was among the lowest-scoring measures and experienced one of the largest declines over the study period.
+- Nurses attending education sessions in the use of smart room technology with surgical patients improved Communication about Medicine (Wang et al., 2013)
+- Physician education and real-time feedback of patient satisfaction via an information technology intervention improved Communication with Doctors and Recommend the Hospital domains.(Banka et al., 2015)  
+- An intervention consisting of communication training for attending physicians found improvement in a single item of Communication with Doctors.(Boissy et al., 2016)
 
-Research suggests that structured education for healthcare providers and improved patient education tools can improve communication-related HCAHPS outcomes.
+HCAHPS Measures improved: Communication with Medicine, Communication with Doctors, Recommend the Hospital
 
-Potential strategies include:
-- Providing nurses with additional education on medication communication.
-- Using patient education videos and smart-room technology to reinforce medication information.
-- Improving communication about medication purpose, instructions, and potential side effects.
-- Incorporating pharmacist-led medication reconciliation into discharge planning.
-
-Wang et al. (2013) found improvements in medication communication following the implementation of patient education interventions using smart-room technology. Figueroa et al. (2018) also identified an association between pharmacist involvement in medication reconciliation and higher HCAHPS communication-about-medicines scores.
 
 **Supporting research:**
 - Wang et al. (2013). *The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population.* Computers, Informatics, Nursing.
-- Figueroa et al. (2018). *Hospital-level care coordination strategies associated with better patient experience.* BMJ Quality & Safety.
+- Banka G, Edgington S, Kyulo N, et al. *Improving patient satisfaction through physician education, feedback, and incentives.* J Hosp Med. 2015; 10(8):497–502. [PubMed: 26014339]
+- Boissy A, Windover AK, Bokar D, et al. *Communication Skills Training for Physicians Improves Patient Satisfaction*. Journal of general internal medicine. 2016
 
 ### 3. Improve the Hospital Environment Through Facility and Room-Based Strategies
 
