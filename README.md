@@ -47,15 +47,13 @@ The HCAHPS survey measures patients' perspectives on several aspects of their ho
 - Willingness to recommend the hospital.
 
 
-**Further details on data sources, cleaning and preparation for analysis are provided in the [SQL](sql) and [python](python/py_data_carpentry_v2.ipynb) code linked.**
+**Further details on data cleaning and preparation for analysis are provided in the [SQL](sql) and [python](python/py_data_carpentry_v2.ipynb) code linked.**
 
 ### Analytical Approach
 
 The analysis focused on the percentage of patients providing a top-box response. Depending on the question, top-box responses included the highest response categories, such as a rating of 9 or 10, "Always," "Strongly Agree," or "Yes."
 
 Average top-box scores were used to compare patient experiences across years, geographic regions, and states. Year-over-year changes were calculated to identify longer-term trends and potential disruptions, including changes during the COVID-19 pandemic.
-
-Correlation analysis was also used to examine relationships between patient experience measures and identify areas where improvement initiatives may have overlapping benefits.
 
 ## Key Findings
 
@@ -172,23 +170,14 @@ Most states followed the national pattern of declining scores between 2020 and 2
 
 ## Recommendations: Evidence-Based Quality Improvement Opportunities
 
-The analysis identified three priority areas for improvement: staff responsiveness, communication about medicines, and quietness of the hospital environment.
+The analysis identified three priority areas for improvement: staff responsiveness, communication about medicines, and quietness of the hospital environment. However, because every measure decreased during the ten year span, all domains will be addressed. 
 
 To identify potential interventions, published peer-reviewed research was reviewed for hospital strategies associated with improvements in HCAHPS scores and patient satisfaction. The following recommendations are based on existing research; hospital characteristics, staffing resources, and operational needs should be considered before implementation.
 
-### 1. Improve Staff Responsiveness Through Structured Nursing Rounds
 
-**Recommended intervention: Hourly 4P Nursing Rounds**
+###**1. Hourly 4P Nursing Rounds**: Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Davidson et al., 2017). One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March (2015), Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
 
-Structured nursing rounds provide an opportunity for nursing teams to proactively address patients' needs, potentially reducing delays in assistance and improving perceptions of staff responsiveness.
-
-The 4P approach focuses on:
-- Pain management.
-- Personal needs, including elimination.
-- Positioning.
-- Placement of needed items within reach.
-
-A systematic review identified nursing rounds as a promising strategy for improving patient satisfaction. Individual quality improvement studies also found improvements in HCAHPS scores following implementation of structured hourly rounding.
+HCAHPS Measures improved: all except responsive of hospital staff
 
 **Supporting research:**
 - Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
