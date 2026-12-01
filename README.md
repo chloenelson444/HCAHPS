@@ -8,17 +8,11 @@ The intended audience includes national healthcare associations, hospital admini
 
 ## Executive Summary
 
-HCAHPS measures patients' perspectives on their hospital care and provides a standardized way to compare patient experiences across U.S. hospitals.
+HCAHPS measures patients' perspectives on their hospital care and provides a standardized way to compare patient experiences across U.S. hospitals. This analysis examined 4.1 million HCAHPS scores from more than 3,000 hospitals over a ten-year period (2016–2025), identifying areas of strength and opportunities for improvement across nine patient experience measures.
 
-An analysis of HCAHPS data from 2016–2025 identified several areas of strength and opportunities for improvement across nine patient experience measures.
+Discharge information consistently received the highest average top-box score (87%), followed by doctor communication (79%) and nurse communication (79%). In contrast, quietness of the hospital environment (56.8%), communication about medicines (60.7%), and staff responsiveness (61.8%) had the lowest scores in 2025. All nine measures experienced declines over the ten-year period. Staff responsiveness had the largest decrease (-4.94 percentage points), followed by quietness (-3.92 percentage points) and communication about medicines (-3.43 percentage points).
 
-Discharge information consistently received the highest average top-box score (87%), followed by doctor communication (79%) and nurse communication (79%). In contrast, quietness of the hospital environment (56.8%), communication about medicines (60.7%), and staff responsiveness (61.8%) had the lowest scores in 2025.
-
-All nine measures experienced declines over the ten-year period. Staff responsiveness had the largest decrease (-4.94 percentage points), followed by quietness (-3.92 percentage points) and communication about medicines (-3.43 percentage points).
-
-The analysis also identified geographic differences in patient experience. West North Central ranked highest overall among U.S. regions, while the Mid-Atlantic ranked lowest. At the state level, Nebraska, South Dakota, Louisiana, Wisconsin, and Minnesota had the highest average scores.
-
-Across nearly all regions and states, patient experience scores declined between 2020 and 2022, followed by signs of recovery beginning in 2023. These findings highlight opportunities for targeted quality improvement, particularly in staff responsiveness, communication about medicines, and the hospital environment.
+Geographic differences in patient experience were also identified. West North Central ranked highest overall among U.S. regions, while the Mid-Atlantic ranked lowest. At the state level, Nebraska, South Dakota, Louisiana, Wisconsin, and Minnesota had the highest average scores. Across nearly all regions and states, patient experience scores declined between 2020 and 2022, followed by signs of recovery beginning in 2023. These findings highlight opportunities for targeted quality improvement, particularly in staff responsiveness, communication about medicines, and the hospital environment.
 
 **An interactive Tableau dashboard summarizing findings can be viewed [here](https://public.tableau.com/app/profile/chloe.nelson7942/viz/HCAHPSPatientExperience2016-2025_17956904323580/HCAHPSRegionLevel#2).**
 
