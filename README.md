@@ -20,7 +20,7 @@ The analysis also identified geographic differences in patient experience. West 
 
 Across nearly all regions and states, patient experience scores declined between 2020 and 2022, followed by signs of recovery beginning in 2023. These findings highlight opportunities for targeted quality improvement, particularly in staff responsiveness, communication about medicines, and the hospital environment.
 
-**An interactive Tableau dashboard summarizing findings can be viewed [here](https://public.tableau.com:9443/views/HCAHPSPatientExperience2016-2025_17956904323580/HCAHPSStateLevel?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).**
+**An interactive Tableau dashboard summarizing findings can be viewed [here](https://public.tableau.com/app/profile/chloe.nelson7942/viz/HCAHPSPatientExperience2016-2025_17956904323580/HCAHPSRegionLevel#2).**
 
 ## Data & Methodology
 
