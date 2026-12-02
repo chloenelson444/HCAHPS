@@ -176,9 +176,11 @@ To identify potential interventions, published peer-reviewed research was review
 
 
 ### 1. Hourly 4P Nursing Rounds 
-Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Davidson et al., 2017). One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March (2015), Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
+Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Jun et al., 2020). 
+- One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March, 2015),
+- Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
 
-HCAHPS Measures improved: all except responsive of hospital staff
+*HCAHPS Measures Improved*: All domains except responsive of hospital staff including Nurse communication, Doctor communication, Communication about medicines, Discharge information, Cleanliness of hospital environment, Quietness of hospital environment, Hospital rating, and Willingness to recommend hospital
 
 
 ### 2. Education Sessions
@@ -189,7 +191,7 @@ Communication about medicines was among the lowest-scoring measures and experien
 - Physician education and real-time feedback of patient satisfaction via an information technology intervention improved Communication with Doctors and Recommend the Hospital domains.(Banka et al., 2015)  
 - An intervention consisting of communication training for attending physicians found improvement in a single item of Communication with Doctors.(Boissy et al., 2016)
 
-HCAHPS Measures improved: Communication with Medicine, Communication with Doctors, Recommend the Hospital
+*HCAHPS Measures Improved*: Communication with Medicine, Communication with Doctors, and Recommend the Hospital
 
 
 **Supporting research:**
@@ -263,3 +265,4 @@ References
 - Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
 - Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
 - Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
+- Jun, J., Stern, K., & Djukic, M. (2020). Integrative review of the interventions for improving patients’ experiences revealed in quality improvement projects. Journal of Patient Experience, 7(6), 882-892.
