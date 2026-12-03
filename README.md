@@ -180,76 +180,89 @@ Based on a review of existing literature, nursing rounds pose as an area where n
 - One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March, 2015),
 - Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
 
-**HCAHPS Measures Improved**: All domains except responsive of hospital staff including Nurse communication; Doctor communication; Communication about Medicines; Discharge Information; Cleanliness of Hospital Environment; Quietness of Hospital Environment; Hospital Rating; Willingness to Recommend Hospital
+> **HCAHPS Measures Improved**: All domains except responsive of hospital staff including Nurse communication; Doctor communication; Communication about  Medicines; Discharge Information; Cleanliness of Hospital Environment; Quietness of Hospital Environment; Hospital Rating; Willingness to Recommend Hospital
 
+&emsp;
+&emsp;
 
 ### 2. Education Sessions
-
 Communication about medicines was among the lowest-scoring measures and experienced one of the largest declines over the study period. Research suggests that structured education for healthcare providers and improved patient education tools can improve communication-related HCAHPS outcomes. 
 
 - Nurses attending education sessions in the use of smart room technology with surgical patients improved Communication about Medicine (Wang et al., 2013)
 - Physician education and real-time feedback of patient satisfaction via an information technology intervention improved Communication with Doctors and Recommend the Hospital domains.(Banka et al., 2015)  
 - An intervention consisting of communication training for attending physicians found improvement in a single item of Communication with Doctors.(Boissy et al., 2016)
 
-**HCAHPS Measures Improved**: Communication with Medicine; Communication with Doctors; Willingness to Recommend Hospital
+> **HCAHPS Measures Improved**: Communication with Medicine; Communication with Doctors; Willingness to Recommend Hospital
 
+&emsp;
+&emsp;
 
 ### 3. Discharge Personel 
 - Ciarmella et al. (2014) employed discharge nurses whose sole responsibility was managing the discharge process for each mother and baby, without taking on additional patient assignments. This model was associated with improved patient satisfaction.
 - A second study (Figueroa et al., 2018) analyzed survey data from a sample of 1,600 acute care hospitals and examined the relationship between HCAHPS scores and care coordination strategies. They found the use of a discharge planner/coordinator was positively associated with the Overall Hospital Rating.
 
-**HCAHPS Measures Improved**: Discharge Information; Overall Hospital Rating
+> **HCAHPS Measures Improved**: Discharge Information; Overall Hospital Rating
+
+&emsp;
+&emsp;
 
 ### 4. Discharge Summaries
 - Figueroa et al. (2018) found that creating discharge summaries before discharge was positively associated with all four HCAHPS measures examined: discharge information, communication about medicines, overall hospital rating, and willingness to recommend the hospital.
   
-**HCAHPS Measures Improved**: Overall Rating of Hospital; Discharge Information; Communication about Medicines; Willingness to Recommend the Hospital.
+> **HCAHPS Measures Improved**: Overall Rating of Hospital; Discharge Information; Communication about Medicines; Willingness to Recommend the Hospital.
+
+&emsp;
+&emsp;
 
 ### 5. Follow-up Telephone Calls 
 - Follow-up telephone calls by nurses within 48 hours from discharge were implemented in 2 studies with nursing leadership rounds. The overall rating of HCAHPS improved in both studies. (Setia & Meade, 2009; Kennedy et al., 2013; Jun et al., 2020).
 - Calling patients 48 hr after discharge was positively associated with Overall Rating of Hospital (Figueroa et al., 2018)
   
-**HCAHPS Measures Improved**: Overall Rating of Hospital
+> **HCAHPS Measures Improved**: Overall Rating of Hospital
 
+&emsp;
+&emsp;
 
 ### 6. Private Patient Rooms versus Double Occupancy
 Quietness was the lowest-scoring patient experience measure across the study period. 
 - Boylan et al. (2019) found that patients assigned to private rooms reported more positive experiences for quietness, overall hospital rating, and willingness to recommend the hospital compared with patients assigned to double-occupancy rooms.
+> **HCAHPS Measures Improved**: Overall Rating of Hospital; Quietness of the Hospital Environment; Willingness to Recommend the Hospital
 
-### 7. Improve the Hospital Environment Through Facility and Room-Based Strategies
+&emsp;
+&emsp;
 
-Research on hospital renovations has also identified improvements in perceived cleanliness following construction of new facilities, although the findings did not demonstrate similar improvements across other patient experience measures.
-
-
+### 7. Animal-Assisted Therapy
+Two of the lowest scoring metrics, responsiveness of staff (r = .59) and Communications about medicines (r = .53), are most highly correlated with communication with nurses.
+- A quality improvement study in Boston, MA found Therapy dogs prior to physical therapy sessions improved communication with nurses and overall hospital rating.
+> **HCAHPS Measures Improved**: Overall Rating of Hospital; Communication with Nurses 
 
 
 ### Considerations for Implementation
 
-Hospital improvement strategies should account for differences in hospital size, location, staffing, and available resources. Research suggests that smaller, rural, nonteaching, and nonprofit hospitals tend to report higher HCAHPS scores than other hospital types.
+Hospital improvement strategies should account for differences in hospital size, location, staffing, and available resources. Research suggests that smaller, rural, nonteaching, and nonprofit hospitals tend to report higher HCAHPS scores than other hospital types (Beckett et al., 2024).
 
 Rather than applying a single intervention across all hospitals, administrators may benefit from identifying high-performing hospitals with similar characteristics and evaluating which practices could be adapted to their own settings.
 
-**Supporting research:**
-- Beckett et al. (2024). *Interventions and hospital characteristics associated with patient experience: an update of the evidence.* Medical Care Research and Review.
 
 
 
-References
 
-*Supporting research:*
-- Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
-- Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
-- Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
-- Jun, J., Stern, K., & Djukic, M. (2020). Integrative review of the interventions for improving patients’ experiences revealed in quality improvement projects. Journal of Patient Experience, 7(6), 882-892.
-- Wang et al. (2013). *The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population.* Computers, Informatics, Nursing.
+
+References 
 - Banka G, Edgington S, Kyulo N, et al. *Improving patient satisfaction through physician education, feedback, and incentives.* J Hosp Med. 2015; 10(8):497–502. [PubMed: 26014339]
+- Beckett et al. (2024). *Interventions and hospital characteristics associated with patient experience: an update of the evidence.* Medical Care Research and Review
+- Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
 - Boissy A, Windover AK, Bokar D, et al. *Communication Skills Training for Physicians Improves Patient Satisfaction*. Journal of general internal medicine. 2016
-- Setia & Meade (2009). *Bundling the value of discharge telephone calls and leader rounding.* Journal of Nursing Administration.
-- Kennedy et al. (2013). *Three nursing interventions' impact on HCAHPS scores.* Journal of Nursing Care Quality.
-- Ciaramella J, Longworth N, Larraz L, Murphy S. Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position. *Nurs Womens Health*. 2014;18:333–9
-- Figueroa et al. (2018). *Hospital-level care coordination strategies associated with better patient experience.* BMJ Quality & Safety.
-- Ciaramella et al. (2014). *Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position.* Nursing for Women's Health.
-
 - Boylan et al. (2019). Research examining private versus double-occupancy rooms and HCAHPS outcomes among total joint arthroplasty patients.
-- Siddiqui et al. (2015). *Changes in patient satisfaction related to hospital renovation: experience with a new clinical building.* Journal of Hospital Medicine.
+- Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
+- Ciaramella et al. (2014). *Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position.* Nursing for Women's Health.
+- Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
+- Figueroa et al. (2018). *Hospital-level care coordination strategies associated with better patient experience.* BMJ Quality & Safety.
+- Harper CM, Dong Y, Thornhill TS, et al. Can therapy dogs improve pain and satisfaction after total joint arthroplasty? A randomized controlled trial. Clin Orthop. 2015; 473(1):372–379. [PubMed: 25201095]
+- Jun, J., Stern, K., & Djukic, M. (2020). Integrative review of the interventions for improving patients’ experiences revealed in quality improvement projects. Journal of Patient Experience, 7(6), 882-892.
+- Kennedy et al. (2013). *Three nursing interventions' impact on HCAHPS scores.* Journal of Nursing Care Quality.
+- Setia & Meade (2009). *Bundling the value of discharge telephone calls and leader rounding.* Journal of Nursing Administration.
+- Wang et al. (2013). *The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population.* Computers, Informatics, Nursing.
+
+
 
