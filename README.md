@@ -194,15 +194,15 @@ Communication about medicines was among the lowest-scoring measures and experien
 **HCAHPS Measures Improved**: Communication with Medicine, Communication with Doctors, and Recommend the Hospital
 
 
-### 3. Follow-up telephone calls
-Follow-up telephone calls by nurses within 48 hours from discharge were implemented in 2 studies with nursing leadership rounds. The overall rating of HCAHPS improved in both studies. (Setia & Meade, 2009; Kennedy et al., 2013; Jun et al., 2020). 
+### 3. Follow-up Telephone Calls
+- Follow-up telephone calls by nurses within 48 hours from discharge were implemented in 2 studies with nursing leadership rounds. The overall rating of HCAHPS improved in both studies. (Setia & Meade, 2009; Kennedy et al., 2013; Jun et al., 2020). 
 
 **HCAHPS Measures Improved**: Overall Rating of Hospital
 
 ### 4. Discharge Nurses
-Discharge nurses The sole responsibilities of these discharge nurses were the discharge process for each mother and baby without taking on a patient assignment. In this model, the patient satisfaction improved (10),
-    1. 10. Ciaramella J, Longworth N, Larraz L, Murphy S. Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position. *Nurs Womens Health*. 2014;18:333–9
+Ciarmella et al. (2014) employed discharge nurses whose sole responsibilities were the discharge process for each mother and baby without taking on a patient assignment. In this model, the patient satisfaction improved.
 
+**HCAHPS Measures Improved**: Discharge Information
 
 Figueroa et al. (2018) found that creating discharge summaries before discharge was positively associated with all four HCAHPS measures examined: discharge information, communication about medicines, overall hospital rating, and willingness to recommend the hospital.
 
@@ -260,5 +260,6 @@ References
 - Wang et al. (2013). *The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population.* Computers, Informatics, Nursing.
 - Banka G, Edgington S, Kyulo N, et al. *Improving patient satisfaction through physician education, feedback, and incentives.* J Hosp Med. 2015; 10(8):497–502. [PubMed: 26014339]
 - Boissy A, Windover AK, Bokar D, et al. *Communication Skills Training for Physicians Improves Patient Satisfaction*. Journal of general internal medicine. 2016
-- - Setia & Meade (2009). *Bundling the value of discharge telephone calls and leader rounding.* Journal of Nursing Administration.
+- Setia & Meade (2009). *Bundling the value of discharge telephone calls and leader rounding.* Journal of Nursing Administration.
 - Kennedy et al. (2013). *Three nursing interventions' impact on HCAHPS scores.* Journal of Nursing Care Quality.
+- Ciaramella J, Longworth N, Larraz L, Murphy S. Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position. *Nurs Womens Health*. 2014;18:333–9
