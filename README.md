@@ -108,34 +108,14 @@ Despite differences in the magnitude of decline, all regions experienced a simil
 
 ### 4. State-Level Differences in Patient Experience
 
-Average patient experience scores varied considerably across states.
+Average patient experience scores varied considerably across states, with Nebraska (76.8%), South Dakota (76.6%), Louisiana (76.3%), Wisconsin (76.0%), and Minnesota (75.6%) recording the highest averages across all years and measures.
 
-**Highest-performing states**
+In contrast, the lowest averages were observed in the District of Columbia (65.5%), New York (66.3%), and New Jersey (67.1%). 
 
-The five highest-ranking states, based on average scores across all years and measures, were:
-
-| State | Average top-box score |
-|---|---:|
-| Nebraska | 76.8% |
-| South Dakota | 76.6% |
-| Louisiana | 76.3% |
-| Wisconsin | 76.0% |
-| Minnesota | 75.6% |
+State-level performance also differed by measure, with South Dakota and Nebraska scoring highest in Overall Hospital Rating, Wisconsin and Vermont in Discharge Information, and Louisiana and Maine in Nurse Communication.
 
 ![](images/state_ranking.png)
 
-
-**Lowest-performing states**
-
-The lowest average scores were observed in:
-
-| State | Average top-box score |
-|---|---:|
-| District of Columbia | 65.5% |
-| New York | 66.3% |
-| New Jersey | 67.1% |
-
-State-level performance also varied by patient experience measure. For example, South Dakota and Nebraska had the highest scores for overall hospital rating, while Wisconsin and Vermont had the highest discharge information scores. Louisiana and Maine performed particularly well in nurse communication.
 
 **Changes Over Time**
 
@@ -225,21 +205,35 @@ Rather than applying a single intervention across all hospitals, administrators 
 
 
 
-References 
-- Banka G, Edgington S, Kyulo N, et al. *Improving patient satisfaction through physician education, feedback, and incentives.* J Hosp Med. 2015; 10(8):497–502. [PubMed: 26014339]
-- Beckett et al. (2024). *Interventions and hospital characteristics associated with patient experience: an update of the evidence.* Medical Care Research and Review
-- Blakley et al. (2011). *The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit.* MEDSURG Nursing.
-- Boissy A, Windover AK, Bokar D, et al. *Communication Skills Training for Physicians Improves Patient Satisfaction*. Journal of general internal medicine. 2016
-- Boylan et al. (2019). Research examining private versus double-occupancy rooms and HCAHPS outcomes among total joint arthroplasty patients.
-- Brosey & March (2015). *Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes.* Journal of Nursing Care Quality.
-- Ciaramella et al. (2014). *Improving efficiency, consistency and satisfaction on a mother–baby unit with the discharge nurse position.* Nursing for Women's Health.
-- Davidson et al. (2017). *Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review.* BMJ Quality & Safety.
-- Figueroa et al. (2018). *Hospital-level care coordination strategies associated with better patient experience.* BMJ Quality & Safety.
-- Harper CM, Dong Y, Thornhill TS, et al. Can therapy dogs improve pain and satisfaction after total joint arthroplasty? A randomized controlled trial. Clin Orthop. 2015; 473(1):372–379. [PubMed: 25201095]
-- Jun, J., Stern, K., & Djukic, M. (2020). Integrative review of the interventions for improving patients’ experiences revealed in quality improvement projects. Journal of Patient Experience, 7(6), 882-892.
-- Kennedy et al. (2013). *Three nursing interventions' impact on HCAHPS scores.* Journal of Nursing Care Quality.
-- Setia & Meade (2009). *Bundling the value of discharge telephone calls and leader rounding.* Journal of Nursing Administration.
-- Wang et al. (2013). *The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population.* Computers, Informatics, Nursing.
+**References**
+
+Banka, G., Edgington, S., Kyulo, N., Padilla, T., Mosley, V., Afsarmanesh, N., ... & Ong, M. K. (2015). Improving patient satisfaction through physician education, feedback, and incentives. Journal of hospital medicine, 10(8), 497-502.
+
+Beckett, M. K., Quigley, D. D., Lehrman, W. G., Giordano, L. A., Cohea, C. W., Goldstein, E. H., & Elliott, M. N. (2024). Interventions and hospital characteristics associated with patient experience: an update of the evidence. Medical Care Research and Review, 81(3), 195-208.
+
+Blakley, D., Kroth, M., & Gregson, J. (2011). The impact of nurse rounding on patient satisfaction in a medical-surgical hospital unit. Medsurg Nursing, 20(6), 327.
+
+Boissy, A., Windover, A. K., Bokar, D., Karafa, M., Neuendorf, K., Frankel, R. M., ... & Rothberg, M. B. (2016). Communication skills training for physicians improves patient satisfaction. Journal of general internal medicine, 31(7), 755-761.
+
+Boylan M. R., Slover J. D., Kelly J., Hutzler L. H., Bosco J. A. (2019). Are HCAHPS scores higher for private vs double-occupancy inpatient rooms in total joint arthroplasty patients? The Journal of Arthroplasty, 34(3), 408–411.
+
+Brosey, L. A., & March, K. S. (2015). Effectiveness of structured hourly nurse rounding on patient satisfaction and clinical outcomes. Journal of Nursing Care Quality, 30(2), 153-159.
+
+Ciaramella, J., Longworth, N., Larraz, L., & Murphy, S. (2014). Improving Efficiency, Consistency and Satisfaction on a Mother‐Baby Unit With the Discharge Nurse Position. Nursing for Women's Health, 18(4), 333-339.
+
+Davidson, K. W., Shaffer, J., Ye, S., Falzon, L., Emeruwa, I. O., Sundquist, K., ... & Ting, H. H. (2017). Interventions to improve hospital patient satisfaction with healthcare providers and systems: a systematic review. BMJ quality & safety, 26(7), 596-606.
+
+Figueroa, J. F., Feyman, Y., Zhou, X., & Joynt Maddox, K. (2018). Hospital-level care coordination strategies associated with better patient experience. BMJ quality & safety, 27(10), 844-851.
+
+Harper, C. M., Dong, Y., Thornhill, T. S., Wright, J., Ready, J., Brick, G. W., & Dyer, G. (2015). Can therapy dogs improve pain and satisfaction after total joint arthroplasty? A randomized controlled trial. Clinical Orthopaedics and Related Research®, 473(1), 372-379.
+
+Jun, J., Stern, K., & Djukic, M. (2020). Integrative review of the interventions for improving patients’ experiences revealed in quality improvement projects. Journal of Patient Experience, 7(6), 882-892.
+
+Kennedy, B., Craig, J. B., Wetsel, M., Reimels, E., & Wright, J. (2013). Three nursing interventions' impact on HCAHPS scores. Journal of nursing care quality, 28(4), 327-334.
+
+Setia, N., & Meade, C. (2009). Bundling the value of discharge telephone calls and leader rounding. JONA: The Journal of Nursing Administration, 39(3), 138-141.
+
+Wang, W., Dudjak, L. A., Larue, E. M., Ren, D., Scholle, C., & Wolf, G. A. (2013). The influence of goal setting and SmartRoom patient education videos on readmission rate, length of stay, and patient satisfaction in the orthopedic spine population. CIN: Computers, Informatics, Nursing, 31(9), 450-456.
 
 
 
