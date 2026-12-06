@@ -22,8 +22,6 @@ Evidence-based quality improvement strategies such as Evidence-based quality imp
 
 ## Data & Methodology
 
-
-
 The analysis includes hospital patient experience data from 2016 through 2025.
 
 ### HCAHPS Measures
@@ -44,6 +42,10 @@ The HCAHPS survey measures patients' perspectives on several aspects of their ho
 **Global Measures**
 - Overall hospital rating.
 - Willingness to recommend the hospital.
+
+### Data Structure
+
+![](images/data_ss.png)
 
 ### Data Sources
 
