@@ -2,9 +2,9 @@
 
 ## Project Background
 
-TerraHealth is a mock healthcare organization focused on funding and evaluating health initiatives. This project examines ten years of Hospital Consumer Assessment of Healthcare Providers and Systems (HCAHPS) data (2016–2025), translating national patient experience trends into actionable recommendations for healthcare stakeholders.
+TerraHealth is a mock healthcare organization focused on evaluating healthcare initiatives and public health data. This project examines ten years of Hospital Consumer Assessment of Healthcare Providers and Systems (HCAHPS) data (2016–2025), translating national patient experience trends into actionable recommendations for healthcare stakeholders.
 
-The intended audience includes national healthcare associations, hospital administrators, and patient experience managers. Recommendations focus on opportunities to improve patient experience at the regional, state, and individual hospital levels through evidence-based quality improvement strategies.
+The intended audience includes healthcare associations, hospital administrators, and patient experience managers. Recommendations focus on opportunities to improve patient experience at the regional, state, and individual hospital levels through evidence-based quality improvement strategies.
 
 ## Executive Summary
 
@@ -22,12 +22,7 @@ Evidence-based quality improvement strategies such as Evidence-based quality imp
 
 ## Data & Methodology
 
-### Data Sources
 
-HCAHPS data were obtained from two sources:
-
-- **Centers for Medicare & Medicaid Services (CMS):** Hospital data for the most recent seven years were retrieved from the [CMS Provider Data Catalog – Archived Hospital Data](https://data.cms.gov/provider-data/archived-data/hospitals).
-- **National Bureau of Economic Research (NBER):** Historical hospital data were retrieved for earlier years from the [CMS Hospital Compare Data Archive](https://www.nber.org/research/data/centers-medicare-medicaid-services-cms-hospital-compare-data).
 
 The analysis includes hospital patient experience data from 2016 through 2025.
 
@@ -50,7 +45,12 @@ The HCAHPS survey measures patients' perspectives on several aspects of their ho
 - Overall hospital rating.
 - Willingness to recommend the hospital.
 
+### Data Sources
 
+HCAHPS data were obtained from two sources:
+
+- **Centers for Medicare & Medicaid Services (CMS):** Hospital data for the most recent seven years were retrieved from the [CMS Provider Data Catalog – Archived Hospital Data](https://data.cms.gov/provider-data/archived-data/hospitals).
+- **National Bureau of Economic Research (NBER):** Historical hospital data were retrieved for earlier years from the [CMS Hospital Compare Data Archive](https://www.nber.org/research/data/centers-medicare-medicaid-services-cms-hospital-compare-data).
 **Further details on data cleaning and preparation for analysis are provided in the [SQL](sql) and [python](python/py_data_carpentry_v2.ipynb) code linked.**
 
 ### Analytical Approach
