@@ -45,7 +45,7 @@ The HCAHPS survey measures patients' perspectives on several aspects of their ho
 
 ### Data Structure
 
-![](images/data_ss.png)
+![](images/data_ss5.png)
 
 ### Data Sources
 
