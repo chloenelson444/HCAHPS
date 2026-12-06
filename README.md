@@ -10,7 +10,7 @@ The intended audience includes healthcare associations, hospital administrators,
 
 HCAHPS measures patients' perspectives on their hospital care and provides a standardized way to compare patient experiences across U.S. hospitals. This analysis examined 4.1 million HCAHPS scores from more than 3,000 hospitals over a ten-year period (2016–2025), identifying areas of strength and opportunities for improvement across nine patient experience measures.
 
-Discharge information consistently received the highest average top-box score (87%), followed by doctor communication (79%) and nurse communication (79%). In contrast, quietness of the hospital environment (56.8%), communication about medicines (60.7%), and staff responsiveness (61.8%) had the lowest scores in 2025. All nine measures experienced declines over the ten-year period. Staff responsiveness had the largest decrease (-4.94 percentage points), followed by quietness (-3.92 percentage points) and communication about medicines (-3.43 percentage points).
+Discharge information consistently received the highest average top-box score (87%), followed by doctor communication (79%) and nurse communication (79%). In contrast, quietness of the hospital environment (56.8%), communication about medicines (60.7%), and staff responsiveness (61.8%) had the lowest scores in 2025. All nine measures experienced declines over the ten-year period. Staff responsiveness had the largest decrease (-4.94 percentage points), followed by quietness of hospital environment (-3.92 percentage points) and communication about medicines (-3.43 percentage points).
 
 Geographic differences in patient experience were also identified. West North Central ranked highest overall among U.S. regions, while the Mid-Atlantic ranked lowest. At the state level, Nebraska, South Dakota, Louisiana, Wisconsin, and Minnesota had the highest average scores. Across nearly all regions and states, patient experience scores declined between 2020 and 2022, followed by signs of recovery beginning in 2023. These findings highlight opportunities for targeted quality improvement, particularly in staff responsiveness, communication about medicines, and the hospital environment.
 
@@ -26,22 +26,9 @@ The analysis includes hospital patient experience data from 2016 through 2025.
 
 ### HCAHPS Measures
 
-The HCAHPS survey measures patients' perspectives on several aspects of their hospital experience. This analysis includes nine measures across three categories:
+![](images/data_ss6.png)
 
-**Composite Measures**
-- Nurse communication: Courtesy and respect, listening, and explanations.
-- Doctor communication: Courtesy and respect, listening, and explanations.
-- Communication about medicines: Medication explanations and discussion of potential side effects.
-- Discharge information: Information about help after discharge and symptoms to watch for.
-- Staff responsiveness: Assistance with the call button and help using the bathroom.
 
-**Individual Measures**
-- Cleanliness of the hospital environment.
-- Quietness of the hospital environment.
-
-**Global Measures**
-- Overall hospital rating.
-- Willingness to recommend the hospital.
 
 ### Data Structure
 
@@ -77,16 +64,16 @@ Several measures maintained average top-box scores above 70% across the ten-year
 
 Discharge information consistently received the highest scores among the measures analyzed.
 
-In contrast, quietness, communication about medicines, and staff responsiveness were among the lowest-scoring measures. These areas also experienced some of the largest declines over the study period. By 2025, average top-box scores for these measures were 56.8% (Quietness), 60.7% (Communication about medicines), and 61.8% (Staff responsiveness) 
+In contrast, quietness of hospital environment, communication about medicines, and staff responsiveness were among the lowest-scoring measures. These areas also experienced some of the largest declines over the study period. By 2025, average top-box scores for these measures were 56.8% (quietness of hospital environment), 60.7% (Communication about medicines), and 61.8% (Staff responsiveness) 
   
 ![](images/measures_linegraph.png)
 
 **Changes from 2016 to 2025**
 
-All nine measures experienced declines over the ten-year period. The largest decreases were concentrated in areas involving staff availability, the hospital environment, and medication communication.
+For all measures, 2016 average top box scores were higher than 2025. That is, all nine measures experienced declines over the ten-year period. The largest decreases were staff responsiveness, quietness of hospital environment, and communication about medicines.
 
 - Staff responsiveness: -4.94 percentage points
-- Quietness: -3.92 percentage points
+- Quietness of hospital environment: -3.92 percentage points
 - Communication about medicines: -3.43 percentage points
 
 ![](images/decade_decrease.png)
@@ -100,9 +87,7 @@ The analysis identified a substantial decline in patient experience scores durin
 
 From 2020 to 2022, average top-box scores decreased by approximately 2.1 percentage points across the nine measures. Every measure declined by at least one percentage point.
 
-The largest decreases occurred in:
-- Willingness to recommend the hospital: -3.3 percentage points.
-- Overall hospital rating: -3.0 percentage points.
+The largest decreases occurred in willingness to recommend the hospital( -3.3 percentage points) and overall hospital rating (-3.0 percentage points).
 
 Scores reached their lowest levels around 2022, followed by signs of recovery beginning in 2023.
 
@@ -116,14 +101,14 @@ The Central United States, particularly the West North Central, West South Centr
 
 **Highest-performing region: West North Central**
 
-West North Central ranked first overall and placed among the top two regions in most patient experience measures:  including Discharge information (88%), nurse communication (81%), cleanliness (75%), doctor’s communication (82%), Hospital Rating (75%), Hospital Recommend (74%), staff responsiveness (69%), and Communication about Medicines (64%). West South Central and East South Central had the highest average scores for quietness, at 67% and 65%, respectively.
+West North Central ranked first overall and placed among the top two regions in most patient experience measures:  including Discharge information (88% average top box score), nurse communication (81%), cleanliness (75%), doctor’s communication (82%), Hospital Rating (75%), Hospital Recommend (74%), staff responsiveness (69%), and Communication about Medicines (64%). West South Central and East South Central had the highest average scores for quietness of hospital environment, at 67% and 65%, respectively.
 
 ![](westnorthcentral.png)
 
 
 **Lowest-performing region: Mid-Atlantic**
 
-The Mid-Atlantic ranked ninth overall and was among the two lowest-performing regions in most measures including Cleanliness (70%), Communication about Medicines (61%), discharge information (86%), Doctors Communication (77%), Hospital Rating (67%), Quietness (52%), Recommend Hospital (66%), Staff Responsiveness (62%). Pacific and South Atlantic were lowest in Nurse communication with 76% and 78% average top box scores respectively. The Pacific and South Atlantic regions had the lowest nurse communication scores, at 76% and 78%, respectively.
+The Mid-Atlantic ranked ninth overall and was among the two lowest-performing regions in most measures including Cleanliness (70% average top box score), Communication about Medicines (61%), discharge information (86%), Doctors Communication (77%), Hospital Rating (67%), Quietness of hospital environment (52%), Recommend Hospital (66%), Staff Responsiveness (62%). Pacific and South Atlantic were lowest in Nurse communication with 76% and 78% average top box scores respectively. The Pacific and South Atlantic regions had the lowest nurse communication scores, at 76% and 78%, respectively.
 
 **Changes Over Time**
 
@@ -182,11 +167,11 @@ To identify potential interventions, published peer-reviewed research was review
 
 
 ### 1. Hourly 4P Nursing Rounds 
-Based on a review of existing literature, nursing rounds pose as an area where nurses and nursing teams can improve patients’ experiences (Jun et al., 2020). 
+Based on a review of existing literature, nursing rounds emerged as an area where nurses and nursing teams can improve patients’ experiences (Jun et al., 2020). 
 - One quality improvement study found a medical-surgical unit in Pennsylvania had all HCAHPS scores increased, except the responsiveness of hospital staff, after the implementation of 4P rounds, (Hourly Nursing rounds pain, elimination, environment, and positioning (also known as 4P or PEEP rounds, (Brosey & March, 2015),
 - Similarly, a medical-surgical unit at an Iowa hospital saw a slight increase in the overall rating of hospital score after the implementation of 4P rounds (Blakley et al., 2011)  
 
-> **HCAHPS Measures Improved**: All domains except responsive of hospital staff including Nurse communication; Doctor communication; Communication about  Medicines; Discharge Information; Cleanliness of Hospital Environment; Quietness of Hospital Environment; Hospital Rating; Willingness to Recommend Hospital
+> **HCAHPS Measures Improved**: All domains except responsiveness of hospital staff including Nurse communication; Doctor communication; Communication about  Medicines; Discharge Information; Cleanliness of Hospital Environment; Quietness of Hospital Environment; Hospital Rating; Willingness to Recommend Hospital
 
 &emsp;
 &emsp;
@@ -230,8 +215,8 @@ Communication about medicines was among the lowest-scoring measures and experien
 &emsp;
 
 ### 6. Private Patient Rooms versus Double Occupancy
-Quietness was the lowest-scoring patient experience measure across the study period. 
-- Boylan et al. (2019) found that patients assigned to private rooms reported more positive experiences for quietness, overall hospital rating, and willingness to recommend the hospital compared with patients assigned to double-occupancy rooms.
+Quietness of hospital environment was the lowest-scoring patient experience measure across the study period. 
+- Boylan et al. (2019) found that patients assigned to private rooms reported more positive experiences for quietness of hospital environment, overall hospital rating, and willingness to recommend the hospital compared with patients assigned to double-occupancy rooms.
 > **HCAHPS Measures Improved**: Overall Rating of Hospital; Quietness of the Hospital Environment; Willingness to Recommend the Hospital
 
 &emsp;
